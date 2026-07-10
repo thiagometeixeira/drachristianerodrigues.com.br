@@ -4,7 +4,7 @@ import '../styles.css'
 const SITE_URL = 'https://drachristianerodrigues.com.br'
 const SITE_TITLE = 'Dra. Christiane Rodrigues | Harmonização Facial & Estética Avançada'
 const SITE_DESCRIPTION = 'Especialista em harmonização facial, botox, fios PDO e preenchimento. Resultados naturais e seguros com técnica e cuidado diferenciados.'
-const OG_IMAGE = `${SITE_URL}/Chris.png`
+const OG_IMAGE = `${SITE_URL}/Chris_1.jpeg`
 
 const structuredData = {
   '@context': 'https://schema.org',

@@ -124,6 +124,7 @@ function Navbar() {
 
   useEffect(() => {
     const handler = () => setScrolled(window.scrollY > 60)
+    handler()
     window.addEventListener('scroll', handler, { passive: true })
     return () => window.removeEventListener('scroll', handler)
   }, [])
@@ -156,7 +157,15 @@ function Navbar() {
         {/* Logo */}
         <a href="#inicio" style={{ textDecoration: 'none', color: scrolled ? 'var(--ink)' : 'var(--cream)' }}>
           <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
-            <span style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '1.4rem', fontWeight: 600, letterSpacing: '0.05em', color: scrolled ? 'var(--ink)' : 'var(--cream)', transition: 'color 0.4s' }}>
+            <span style={{
+              fontFamily: 'Cormorant Garamond, serif',
+              fontSize: '1.4rem',
+              fontWeight: 600,
+              letterSpacing: '0.05em',
+              color: scrolled ? 'var(--ink)' : 'var(--cream)',
+              textShadow: scrolled ? 'none' : '0 1px 6px rgba(0,0,0,0.35)',
+              transition: 'color 0.4s',
+            }}>
               Dra. Christiane Rodrigues
             </span>
             <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.58rem', letterSpacing: '0.3em', textTransform: 'uppercase', color: 'var(--gold)', marginTop: '2px', fontWeight: 500 }}>
@@ -330,7 +339,7 @@ function Hero() {
         <div style={{
           position: 'absolute',
           inset: 0,
-          backgroundImage: 'url(/Chris.png)',
+          backgroundImage: 'url(/chris_2.jpeg)',
           backgroundSize: 'cover',
           backgroundPosition: 'center 20%',
           filter: 'sepia(20%) brightness(0.7)',
@@ -518,7 +527,7 @@ function SobreSection() {
             }}>
               {/* Portrait photo */}
               <img
-                src="/Chris.png"
+                src="/Chris_1.jpeg"
                 alt="Dra. Christiane Rodrigues"
                 style={{
                   width: '100%',
