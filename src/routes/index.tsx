@@ -162,9 +162,9 @@ function Navbar() {
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 2rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         {/* Logo */}
-        <a href="#inicio" style={{ textDecoration: 'none', color: 'var(--ink)' }}>
+        <a href="#inicio" style={{ textDecoration: 'none', color: scrolled ? 'var(--ink)' : 'var(--cream)' }}>
           <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
-            <span style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '1.4rem', fontWeight: 600, letterSpacing: '0.05em', color: 'var(--ink)' }}>
+            <span style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '1.4rem', fontWeight: 600, letterSpacing: '0.05em', color: scrolled ? 'var(--ink)' : 'var(--cream)', transition: 'color 0.4s' }}>
               Dra. Christiane Gonçalves Rodrigues
             </span>
             <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.58rem', letterSpacing: '0.3em', textTransform: 'uppercase', color: 'var(--gold)', marginTop: '2px', fontWeight: 500 }}>
@@ -213,8 +213,8 @@ function Navbar() {
               display: 'block',
               width: '22px',
               height: '1px',
-              background: 'var(--ink)',
-              transition: 'transform 0.3s, opacity 0.3s',
+              background: scrolled ? 'var(--ink)' : 'var(--cream)',
+              transition: 'transform 0.3s, opacity 0.3s, background 0.4s',
               transform: menuOpen ? (i === 1 ? 'scaleX(0)' : i === 0 ? 'rotate(45deg) translate(4px, 4px)' : 'rotate(-45deg) translate(4px, -4px)') : 'none',
               opacity: menuOpen && i === 1 ? 0 : 1,
             }} />
@@ -385,9 +385,7 @@ function Hero() {
               letterSpacing: '-0.01em',
             }}
           >
-            Beleza que{' '}
-            <em style={{ fontStyle: 'italic', color: 'var(--rose-mid)' }}>revela</em>{' '}
-            a sua<br />essência
+            Pronta pra se<br /><em style={{ fontStyle: 'italic', color: 'var(--rose-mid)' }}>redescobrir</em>?
           </h1>
 
           <div className="ornament animate-fade-up delay-2" style={{ justifyContent: 'flex-start', marginLeft: 0 }}>
@@ -408,7 +406,7 @@ function Hero() {
               maxWidth: '440px',
             }}
           >
-            Especialista em harmonização facial com foco em resultados naturais e seguros.
+            Especialista em Harmonização Orofacial - HOF com foco em resultados naturais e seguros.
             Técnicas minimamente invasivas que realçam sua beleza única, respeitando
             cada traço da sua identidade.
           </p>
@@ -1076,7 +1074,7 @@ function TestimonialsSection() {
     },
     {
       name: 'Gabriel Neves',
-      treatment: 'Estética',
+      treatment: 'Botox, Clareamento e Ortodontia Invisível',
       stars: 5,
       text: 'Ótima profissional! Já fiz diversos tratamentos e os resultados sempre perfeitos.',
     },
