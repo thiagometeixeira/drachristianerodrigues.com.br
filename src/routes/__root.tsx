@@ -2,14 +2,14 @@ import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import '../styles.css'
 
 const SITE_URL = 'https://drachristianerodrigues.com.br'
-const SITE_TITLE = 'Dra. Christiane Gonçalves Rodrigues | Harmonização Facial & Estética Avançada'
+const SITE_TITLE = 'Dra. Christiane Rodrigues | Harmonização Facial & Estética Avançada'
 const SITE_DESCRIPTION = 'Especialista em harmonização facial, botox, fios PDO e preenchimento. Resultados naturais e seguros com técnica e cuidado diferenciados.'
 const OG_IMAGE = `${SITE_URL}/Chris.png`
 
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'Dentist',
-  name: 'Dra. Christiane Gonçalves Rodrigues',
+  name: 'Dra. Christiane Rodrigues',
   image: OG_IMAGE,
   url: SITE_URL,
   telephone: '+5511999999999',
