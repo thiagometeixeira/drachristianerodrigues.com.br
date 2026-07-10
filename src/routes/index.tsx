@@ -358,9 +358,9 @@ function Hero() {
         <div style={{
           position: 'absolute',
           inset: 0,
-          backgroundImage: 'url(/placeholder.png)',
+          backgroundImage: 'url(/Chris.png)',
           backgroundSize: 'cover',
-          backgroundPosition: 'center top',
+          backgroundPosition: 'center 20%',
           filter: 'sepia(20%) brightness(0.7)',
           zIndex: 0,
         }} />
@@ -551,28 +551,18 @@ function SobreSection() {
               background: 'var(--rose-light)',
               overflow: 'hidden',
             }}>
-              {/* Portrait placeholder with elegant pattern */}
-              <svg viewBox="0 0 400 530" style={{ width: '100%', height: '100%' }} preserveAspectRatio="xMidYMid slice">
-                <defs>
-                  <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#F8EDE8" />
-                    <stop offset="100%" stopColor="#E8C4B8" />
-                  </linearGradient>
-                  <radialGradient id="faceGrad" cx="50%" cy="35%" r="45%">
-                    <stop offset="0%" stopColor="#F0D5C8" stopOpacity="0.8" />
-                    <stop offset="100%" stopColor="#D4896E" stopOpacity="0.3" />
-                  </radialGradient>
-                </defs>
-                <rect width="400" height="530" fill="url(#bgGrad)" />
-                {/* Silhouette */}
-                <ellipse cx="200" cy="165" rx="72" ry="90" fill="url(#faceGrad)" opacity="0.7" />
-                <path d="M90 530 Q200 380 310 530" fill="#D4896E" opacity="0.2" />
-                {/* Botanical accent */}
-                <circle cx="350" cy="80" r="30" fill="none" stroke="#C9A96E" strokeWidth="0.5" opacity="0.5" />
-                <circle cx="350" cy="80" r="20" fill="none" stroke="#C9A96E" strokeWidth="0.5" opacity="0.4" />
-                <line x1="350" y1="50" x2="350" y2="20" stroke="#C9A96E" strokeWidth="0.5" opacity="0.4" />
-                <line x1="350" y1="110" x2="350" y2="140" stroke="#C9A96E" strokeWidth="0.5" opacity="0.4" />
-              </svg>
+              {/* Portrait photo */}
+              <img
+                src="/Chris.png"
+                alt="Dra. Christiane Rodrigues"
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'cover',
+                  objectPosition: 'center 15%',
+                  display: 'block',
+                }}
+              />
 
               {/* Gold badge */}
               <div style={{
@@ -897,13 +887,13 @@ function ResultadosSection() {
       after: 'Lábios com volume harmonioso e contorno bem delineado',
     },
     {
-      treatment: 'Fios PDO',
+      treatment: 'Preenchimento Facial',
       label: 'Lifting Sem Cirurgia',
       before: 'Flacidez facial e perda de definição do óvulo do rosto',
       after: 'Contorno facial mais firme e definido com efeito lifting',
     },
     {
-      treatment: 'Harmonização Completa',
+      treatment: 'Bigode Chinês',
       label: 'Protocolo Full Face',
       before: 'Assimetrias e proporções faciais desequilibradas',
       after: 'Rosto harmonioso com proporções equilibradas e natural',
@@ -1055,46 +1045,40 @@ function ResultadosSection() {
 function TestimonialsSection() {
   const testimonials = [
     {
-      name: 'Mariana Oliveira',
-      age: 38,
+      name: 'Marcos Dias',
       treatment: 'Harmonização Facial',
       stars: 5,
-      text: 'Sempre tive receio de fazer procedimentos estéticos por medo do resultado artificial. A Dra. Isabella entendeu exatamente o que eu queria: parecer eu mesma, mas mais descansada. O resultado foi simplesmente perfeito. Já indiquei para todas as minhas amigas.',
+      text: 'Gostaria de registrar minha satisfação com o atendimento da Dra. Christiane Rodrigues. Profissional competente e dedicada, conduz o tratamento com atenção e cuidado, transmitindo confiança e tranquilidade aos pacientes.',
     },
     {
-      name: 'Fernanda Costa',
-      age: 42,
-      treatment: 'Botox & Preenchimento',
+      name: 'Erica GP',
+      treatment: 'Harmonização Facial',
       stars: 5,
-      text: 'Fiz botox e preenchimento labial pela primeira vez com a Dra. Isabella. Fiquei impressionada com a leveza do procedimento e a naturalidade do resultado. Ela explicou cada etapa com muita clareza e me deixou completamente à vontade.',
+      text: 'Inenarrável o nível de profissionalismo da Dra. Cris. Ela explica cada detalhe até você entender, e te mostra o que é melhor para você! Sinto-me única e especial qual estou sendo cuidada por ela!',
     },
     {
-      name: 'Camila Mendes',
-      age: 35,
-      treatment: 'Fios PDO',
+      name: 'Anita Viviani',
+      treatment: 'Harmonização Facial',
       stars: 5,
-      text: 'Os fios PDO foram a solução que eu precisava para a flacidez. O lifting ficou incrível — minha pele ficou muito mais firme e o contorno do rosto voltou. A Dra. Isabella é extremamente competente e atenciosa. Voltarei com certeza.',
+      text: 'Melhor Especialista em Harmonização Facial do Mundo, habilidosa, cuidadosa, experiente, atenciosa durante e no pós…difícil achar profissionais assim. Meus procedimentos ficaram perfeitos. Recomendo muito!!!',
     },
     {
-      name: 'Ana Beatriz Lima',
-      age: 29,
-      treatment: 'Preenchimento Labial',
+      name: 'Mateos de Mateus',
+      treatment: 'Tratamento Clínico e Estético',
       stars: 5,
-      text: 'Sonhava em ter lábios mais definidos, mas tinha muito medo de exagerar. A Dra. Isabella dosou perfeitamente — o resultado é exatamente o que eu queria: volumoso e natural ao mesmo tempo. Estou apaixonada!',
+      text: 'Sou cliente da Christiane há 18 anos. Neste período a Chris sempre cuidou de mim e da minha família com muito profissionalismo. Hoje minha família toda passamos com a Chris. Uma pessoa extraordinária.',
     },
     {
-      name: 'Renata Souza',
-      age: 45,
-      treatment: 'Protocolo Anti-Aging',
+      name: 'Larrisa Rocha',
+      treatment: 'Tratamento Clínico e Estético',
       stars: 5,
-      text: 'Aos 45 anos, queria dar uma renovada no rosto sem parecer que fiz algo. O protocolo personalizado da Dra. Isabella foi perfeito: combinou botox e bioestimulador e o resultado é que eu pareço 8 anos mais jovem, com um visual completamente natural.',
+      text: 'A Dr Chris cuida de mim desde a minha pré-adolescência, ela transformou o meu sorriso, elevou a minha autoestima. Sou eternamente grata pelo cuidado e atenção a mim e minha família, confio muito no seu trabalho, aliás ela tem mãos de fada. Indico de olhos fechados. Amo demais seu trabalho e a pessoa incrível que ela é.',
     },
     {
-      name: 'Juliana Ramos',
-      age: 33,
-      treatment: 'Harmonização Completa',
+      name: 'Gabriel Neves',
+      treatment: 'Estética',
       stars: 5,
-      text: 'Fiz a harmonização facial completa e me sinto uma nova pessoa — mas no bom sentido. Continuo sendo eu, só muito mais segura e bonita. A equipe é maravilhosa, o ambiente é lindo e o atendimento é impecável do início ao fim.',
+      text: 'Ótima profissional! Já fiz diversos tratamentos e os resultados sempre perfeitos.',
     },
   ]
 
@@ -1103,7 +1087,7 @@ function TestimonialsSection() {
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 2rem' }}>
 
         <div style={{ textAlign: 'center', marginBottom: '5rem' }}>
-          <span className="section-label">O que dizem nossas pacientes</span>
+          <span className="section-label">O que dizem nossos pacientes</span>
           <span className="deco-line" style={{ margin: '1rem auto 0' }} />
           <h2 style={{
             fontFamily: 'Cormorant Garamond, serif',
@@ -1116,7 +1100,7 @@ function TestimonialsSection() {
             Histórias de Confiança
           </h2>
           <p style={{ fontWeight: 300, color: 'var(--ink-muted)', maxWidth: '460px', margin: '0 auto', lineHeight: 1.9 }}>
-            A satisfação das nossas pacientes é a melhor evidência da qualidade
+            A satisfação dos nossos pacientes é a melhor evidência da qualidade
             e do cuidado que colocamos em cada atendimento.
           </p>
         </div>
@@ -1145,36 +1129,13 @@ function TestimonialsSection() {
                   {t.name}
                 </div>
                 <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.7rem', color: 'var(--gold)', marginTop: '2px', letterSpacing: '0.05em' }}>
-                  {t.age} anos · {t.treatment}
+                  {t.treatment}
                 </div>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Google rating */}
-        <div style={{
-          marginTop: '4rem',
-          padding: '2.5rem',
-          background: 'var(--cream)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          gap: '2rem',
-          flexWrap: 'wrap',
-        }}>
-          <div style={{ textAlign: 'center' }}>
-            <div style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '3.5rem', fontWeight: 300, color: 'var(--ink)', lineHeight: 1 }}>4.9</div>
-            <Stars count={5} />
-            <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.65rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--ink-light)', marginTop: '6px' }}>
-              Google Reviews
-            </div>
-          </div>
-          <div style={{ width: '1px', height: '60px', background: 'rgba(201,169,110,0.3)' }} />
-          <div style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '1.2rem', fontStyle: 'italic', color: 'var(--ink-muted)', maxWidth: '400px', lineHeight: 1.7 }}>
-            "Mais de 280 avaliações verificadas de pacientes reais no Google Meu Negócio"
-          </div>
-        </div>
       </div>
 
       <style>{`
@@ -1283,14 +1244,18 @@ function ContatoSection() {
   const [formData, setFormData] = useState({ nome: '', telefone: '', email: '', procedimento: '', mensagem: '' })
   const [submitted, setSubmitted] = useState(false)
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const encode = (data: Record<string, string>) =>
+    Object.entries(data)
+      .map(([key, val]) => `${encodeURIComponent(key)}=${encodeURIComponent(val)}`)
+      .join('&')
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    const message = `Olá! Me chamo ${formData.nome}.%0A` +
-      `Telefone: ${formData.telefone}%0A` +
-      `Email: ${formData.email}%0A` +
-      `Interesse: ${formData.procedimento}%0A` +
-      `Mensagem: ${formData.mensagem}`
-    window.open(`https://wa.me/5511999999999?text=${message}`, '_blank')
+    await fetch('/contact-form.html', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: encode({ 'form-name': 'contato', ...formData }),
+    })
     setSubmitted(true)
   }
 
@@ -1402,11 +1367,17 @@ function ContatoSection() {
                   Mensagem Enviada!
                 </h3>
                 <p style={{ color: 'rgba(253,248,242,0.5)', fontWeight: 300, lineHeight: 1.8 }}>
-                  Você será redirecionada para o WhatsApp. Retornaremos em breve.
+                  Recebemos sua mensagem por e-mail e retornaremos em breve.
                 </p>
               </div>
             ) : (
               <form onSubmit={handleSubmit}>
+                <input type="hidden" name="form-name" value="contato" />
+                <p style={{ display: 'none' }}>
+                  <label>
+                    Não preencha este campo: <input name="bot-field" tabIndex={-1} autoComplete="off" />
+                  </label>
+                </p>
                 <h3 style={{
                   fontFamily: 'Cormorant Garamond, serif',
                   fontSize: '1.6rem',
@@ -1417,7 +1388,7 @@ function ContatoSection() {
                   Solicitar Avaliação
                 </h3>
                 <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.75rem', color: 'rgba(253,248,242,0.35)', fontWeight: 300, marginBottom: '2.5rem' }}>
-                  Preencha o formulário e entraremos em contato pelo WhatsApp.
+                  Preencha o formulário e entraremos em contato por e-mail.
                 </p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
@@ -1502,7 +1473,7 @@ function ContatoSection() {
                     e.currentTarget.style.color = 'var(--ink)'
                   }}
                 >
-                  Enviar via WhatsApp
+                  Enviar Mensagem
                 </button>
 
                 <p style={{

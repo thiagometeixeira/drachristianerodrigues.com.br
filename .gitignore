@@ -8,3 +8,5 @@ dist/
 *.log
 .DS_Store
 CLAUDE.local.md
+.claude/settings.json
+src/routeTree.gen.ts
