@@ -819,7 +819,7 @@ function ProcedimentosSection() {
 
               {/* CTA */}
               <a
-                href="https://wa.me/5511999999999?text=Olá!%20Tenho%20interesse%20em%20saber%20mais%20sobre%20o%20procedimento."
+                href="https://www.instagram.com/drachristianerodrigues"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -1387,7 +1387,7 @@ function ContatoSection() {
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
                     <input
                       type="tel"
-                      placeholder="WhatsApp"
+                      placeholder="Telefone"
                       className="form-input"
                       value={formData.telefone}
                       onChange={(e) => setFormData({ ...formData, telefone: e.target.value })}
@@ -1580,8 +1580,6 @@ function Footer() {
     </footer>
   )
 }
-
-// ─── WhatsApp Floating Button ──────────────────────────────────────────────────
 
 // ─── Main Page ────────────────────────────────────────────────────────────────
 
