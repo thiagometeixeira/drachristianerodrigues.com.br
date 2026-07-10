@@ -70,10 +70,12 @@ function IconCheck() {
   )
 }
 
-function IconPhone() {
+function IconInstagram() {
   return (
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.02 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.98 6.98l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
     </svg>
   )
 }
@@ -1275,7 +1277,7 @@ function ContatoSection() {
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
               {[
-                { icon: <IconPhone />, label: 'WhatsApp', value: '(11) 9 9999-9999', href: 'https://wa.me/5511999999999' },
+                { icon: <IconInstagram />, label: 'Instagram', value: 'Me envie uma DM', href: 'https://www.instagram.com/drachristianerodrigues' },
                 { icon: <IconMail />, label: 'E-mail', value: 'kikah.orto@gmail.com', href: 'mailto:kikah.orto@gmail.com' },
                 { icon: <IconMapPin />, label: 'Clínica', value: 'Av. Rouxinol, 1041, cj 908', href: '#' },
               ].map((item, i) => (
@@ -1532,11 +1534,11 @@ function Footer() {
               Contato
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-              <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none', color: 'rgba(253,248,242,0.4)', fontSize: '0.85rem', fontWeight: 300, transition: 'color 0.3s' }}
+              <a href="https://www.instagram.com/drachristianerodrigues" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none', color: 'rgba(253,248,242,0.4)', fontSize: '0.85rem', fontWeight: 300, transition: 'color 0.3s' }}
                 onMouseEnter={(e) => e.currentTarget.style.color = 'var(--cream)'}
                 onMouseLeave={(e) => e.currentTarget.style.color = 'rgba(253,248,242,0.4)'}>
-                <span style={{ color: 'var(--gold)' }}><IconPhone /></span>
-                (11) 9 9999-9999
+                <span style={{ color: 'var(--gold)' }}><IconInstagram /></span>
+                @drachristianerodrigues
               </a>
               <a href="mailto:kikah.orto@gmail.com" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none', color: 'rgba(253,248,242,0.4)', fontSize: '0.85rem', fontWeight: 300, transition: 'color 0.3s' }}
                 onMouseEnter={(e) => e.currentTarget.style.color = 'var(--cream)'}
